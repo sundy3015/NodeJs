@@ -2,5 +2,6 @@
     "editor.foldingImportsByDefault": true,
     "typescript.preferences.importModuleSpecifierEnding": "js",
     "typescript.preferences.importModuleSpecifier": "relative",
+    "typescript.tsdk": "node_modules/typescript/lib",
     "svn.ignoreMissingSvnWarning": true
 }
