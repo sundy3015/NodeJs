@@ -6,9 +6,10 @@
   "type": "module",
   "scripts": {
     "build": " tsc --watch",
+    "typecheck": "tsc --noEmit",
     "build:exe": "node --build-sea sea-config.json",
     "build:ci": "node  lib/index.js > out.log 2> error.log",
-    "test": "cls&&node lib/index.js",
+    "test": "node --test --import tsx test/*.test.ts",
     "test:js": " cls&&node --env-file=.env --watch lib/index.js sundy",
     "test:ts": " cls&&tsx watch ./src/index.ts",
     "start": " cls&&node --env-file=.env --watch lib/index.js sundy",
